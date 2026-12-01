@@ -42,6 +42,7 @@ Los documentos académicos originales son fuentes históricas. Una vez incorpora
 - Consultar la [visión y alcance del MVP](docs/product/vision-and-scope.md).
 - Usar la [guía de aceptación del MVP](docs/product/mvp-acceptance.md) para saber qué resultado es suficiente y qué evidencia conservar.
 - Leer la [replanificación tras la demo](docs/planning/mvp-replan-2026-09-29.md) y la [hoja de ruta](docs/planning/implementation-roadmap.md) para distinguir lo integrado de lo pendiente.
+- Consultar el [plan priorizado del MVP, piloto y operación de zafra](docs/planning/mvp-piloto-y-operacion-zafra.md), con calendario continuo, mensajes demorados y contingencia en báscula.
 - Revisar el [catálogo de casos de uso](docs/product/use-case-catalog.md).
 - Consultar la [matriz de 61 reglas de negocio](docs/product/business-rules.md).
 - Leer las [políticas operativas del MVP](docs/architecture/decisions/ADR-004-politicas-operativas-del-mvp.md) y distinguirlas de los detalles todavía abiertos.
