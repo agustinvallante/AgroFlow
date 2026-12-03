@@ -1,7 +1,7 @@
 # Replanificación del MVP tras la demo local
 
 - Corte de revisión: `main` en `ef4cc5b` (2026-09-29).
-- Propósito: distinguir trabajo **integrado**, brechas y evidencia pendiente para la [épica #46](https://github.com/agustinvallante/AgroFlow/issues/46). Este documento es un mapa de implementación, no modifica las especificaciones vigentes.
+- Propósito: distinguir trabajo **integrado**, brechas y evidencia pendiente para la [épica #46](https://github.com/agustinvallante/ZafraFlow/issues/46). Este documento es un mapa de implementación, no modifica las especificaciones vigentes.
 - Fuentes normativas: [`openspec/specs/`](../../openspec/specs/), [OpenAPI](../contracts/openapi.yaml) y [guía de aceptación](../product/mvp-acceptance.md). Las simplificaciones de la [demo local](local-demo-scope.md) no reducen el MVP.
 
 **Seguimiento vigente al 2026-10-15:** [actualización del backlog y aportes pendientes](mvp-backlog-sync-2026-10-15.md). #76/#77 ya se integraron y B01 #8 está cerrada. La tabla de este documento conserva el relevamiento histórico de `ef4cc5b`; no usarla para volver a planificar código retirado. Las PRs #47/#79/#80 se consideran aportes condicionales, y #88 sólo una propuesta documental no implementada.
@@ -12,9 +12,9 @@ Actualización de integración (2026-10-07): la PR #76 se revisa sobre la rama d
 
 | Área | Base integrada en `main` | Límite comprobable |
 |---|---|---|
-| Contrato | PR [#55](https://github.com/agustinvallante/AgroFlow/pull/55), [#56](https://github.com/agustinvallante/AgroFlow/pull/56), [#57](https://github.com/agustinvallante/AgroFlow/pull/57), [#58](https://github.com/agustinvallante/AgroFlow/pull/58) y [#60](https://github.com/agustinvallante/AgroFlow/pull/60): alcance, runbook y OpenAPI `0.3.0` para la demo de turnos. | El contrato publicado cubre salud y cuatro operaciones de turnos **sin autenticación**. No describe todo el MVP. |
-| Modelo y API | PR [#50](https://github.com/agustinvallante/AgroFlow/pull/50) y [#61](https://github.com/agustinvallante/AgroFlow/pull/61): entidades iniciales, migraciones y seed SQLite; alta, listado, detalle y transiciones/cancelación de turnos con pruebas. | `LocalDemo:Enabled` activa esta API y persistencia sólo en el perfil local. Conviven módulos heredados de comercio electrónico; falta identidad/segregación, prioridad completa, idempotencia, CRUD, interrupciones y lecturas operativas. |
-| Frontend | PR [#66](https://github.com/agustinvallante/AgroFlow/pull/66) y [#65](https://github.com/agustinvallante/AgroFlow/pull/65): React/Vite, cola y detalle conectables por HTTP, alta, filtros, transición, cancelación, polling y pruebas. | Sólo el recorrido de turnos usa HTTP con `VITE_DATA_SOURCE=http`. Panel general, transportistas, chatbot, reportes y configuración siguen en mock. La [ADR-005](../architecture/decisions/ADR-005-continuidad-react-vite-para-el-mvp.md) fija continuidad de esta base; la PR #47 no está integrada. |
+| Contrato | PR [#55](https://github.com/agustinvallante/ZafraFlow/pull/55), [#56](https://github.com/agustinvallante/ZafraFlow/pull/56), [#57](https://github.com/agustinvallante/ZafraFlow/pull/57), [#58](https://github.com/agustinvallante/ZafraFlow/pull/58) y [#60](https://github.com/agustinvallante/ZafraFlow/pull/60): alcance, runbook y OpenAPI `0.3.0` para la demo de turnos. | El contrato publicado cubre salud y cuatro operaciones de turnos **sin autenticación**. No describe todo el MVP. |
+| Modelo y API | PR [#50](https://github.com/agustinvallante/ZafraFlow/pull/50) y [#61](https://github.com/agustinvallante/ZafraFlow/pull/61): entidades iniciales, migraciones y seed SQLite; alta, listado, detalle y transiciones/cancelación de turnos con pruebas. | `LocalDemo:Enabled` activa esta API y persistencia sólo en el perfil local. Conviven módulos heredados de comercio electrónico; falta identidad/segregación, prioridad completa, idempotencia, CRUD, interrupciones y lecturas operativas. |
+| Frontend | PR [#66](https://github.com/agustinvallante/ZafraFlow/pull/66) y [#65](https://github.com/agustinvallante/ZafraFlow/pull/65): React/Vite, cola y detalle conectables por HTTP, alta, filtros, transición, cancelación, polling y pruebas. | Sólo el recorrido de turnos usa HTTP con `VITE_DATA_SOURCE=http`. Panel general, transportistas, chatbot, reportes y configuración siguen en mock. La [ADR-005](../architecture/decisions/ADR-005-continuidad-react-vite-para-el-mvp.md) fija continuidad de esta base; la PR #47 no está integrada. |
 | n8n y QA | Existen un [runbook de demo](../development/local-demo-runbook.md) y un repositorio separado de chatbot: [agroflow-chatbot](https://github.com/BraianMedrano/agroflow-chatbot). | La presencia de un workflow o un runbook no demuestra por sí sola las puertas de aceptación ni dos ejecuciones integradas reproducibles. Verificar el export, su seguridad, reintentos y evidencia de extremo a extremo. |
 
 La demo añadió una porción vertical valiosa, pero **no está aceptada como MVP**. El equipo eligió SQLite para el MVP en la [ADR-006](../architecture/decisions/ADR-006-sqlite-para-persistencia-del-mvp.md); esto no traslada el supuesto de un único ingenio, la ausencia de login ni el perfil `LocalDemo` al producto final. WAL sólo se habilitará si supera las pruebas acordadas.
@@ -44,15 +44,15 @@ Los `Bxx` son issues existentes del [Project Backend](https://github.com/users/a
 
 | Frontend | Issue | Delta principal |
 |---|---|---|
-| F01 | [#67](https://github.com/agustinvallante/AgroFlow/issues/67) | Acceso y sesión. |
-| F02 | [#68](https://github.com/agustinvallante/AgroFlow/issues/68) | Transportistas. |
-| F03 | [#69](https://github.com/agustinvallante/AgroFlow/issues/69) | Camiones. |
-| F04 | [#70](https://github.com/agustinvallante/AgroFlow/issues/70) | Fincas. |
-| F05 | [#71](https://github.com/agustinvallante/AgroFlow/issues/71) | Asociaciones transportista–camión. |
-| F06 | [#72](https://github.com/agustinvallante/AgroFlow/issues/72) | Evolución del recorrido HTTP de turnos. |
-| F07 | [#73](https://github.com/agustinvallante/AgroFlow/issues/73) | Dashboard, franjas y cupos reales. |
-| F08 | [#74](https://github.com/agustinvallante/AgroFlow/issues/74) | Interrupciones. |
-| F09 | [#75](https://github.com/agustinvallante/AgroFlow/issues/75) | Estados UX, límites de vistas no-MVP y QA integrada. |
+| F01 | [#67](https://github.com/agustinvallante/ZafraFlow/issues/67) | Acceso y sesión. |
+| F02 | [#68](https://github.com/agustinvallante/ZafraFlow/issues/68) | Transportistas. |
+| F03 | [#69](https://github.com/agustinvallante/ZafraFlow/issues/69) | Camiones. |
+| F04 | [#70](https://github.com/agustinvallante/ZafraFlow/issues/70) | Fincas. |
+| F05 | [#71](https://github.com/agustinvallante/ZafraFlow/issues/71) | Asociaciones transportista–camión. |
+| F06 | [#72](https://github.com/agustinvallante/ZafraFlow/issues/72) | Evolución del recorrido HTTP de turnos. |
+| F07 | [#73](https://github.com/agustinvallante/ZafraFlow/issues/73) | Dashboard, franjas y cupos reales. |
+| F08 | [#74](https://github.com/agustinvallante/ZafraFlow/issues/74) | Interrupciones. |
+| F09 | [#75](https://github.com/agustinvallante/ZafraFlow/issues/75) | Estados UX, límites de vistas no-MVP y QA integrada. |
 
 | Frente | Issues | Inicio verificable |
 |---|---|---|

@@ -60,7 +60,7 @@ npx --yes @fission-ai/openspec@1.13.1 validate --all --strict --no-interactive
 - Elegir un issue en [ZafraFlow — Backend](https://github.com/users/agustinvallante/projects/2) o [ZafraFlow — Frontend](https://github.com/users/agustinvallante/projects/1). Son dos tableros del mismo repositorio.
 - Confirmar capacidad y criterios de aceptación.
 - Revisar dependencias y decisiones abiertas.
-- Para el backend, comenzar por [B00 y las decisiones del recorrido MVP](https://github.com/agustinvallante/AgroFlow/issues/7); reutilizar las rutas de turnos ya publicadas en OpenAPI y no suponer vigentes las rutas históricas de títulos de issues.
+- Para el backend, comenzar por [B00 y las decisiones del recorrido MVP](https://github.com/agustinvallante/ZafraFlow/issues/7); reutilizar las rutas de turnos ya publicadas en OpenAPI y no suponer vigentes las rutas históricas de títulos de issues.
 - Para frontend, partir de React/Vite conforme a [ADR-005](../architecture/decisions/ADR-005-continuidad-react-vite-para-el-mvp.md), no de la propuesta Next.js aún no integrada.
 - Seguir [el flujo del equipo](../development/team-workflow.md).
 

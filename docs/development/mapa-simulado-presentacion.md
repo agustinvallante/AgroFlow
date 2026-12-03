@@ -1,6 +1,6 @@
 # Probar el mapa simulado de ZafraFlow
 
-El mapa permite demostrar viajes ficticios de finca a ingenio. Su alcance se define en el [cambio OpenSpec mapa-simulado-presentacion](../../openspec/changes/mapa-simulado-presentacion/proposal.md). La preparación del guion completo se sigue en [#111](https://github.com/agustinvallante/AgroFlow/issues/111).
+El mapa permite demostrar viajes ficticios de finca a ingenio. Su alcance se define en el [cambio OpenSpec mapa-simulado-presentacion](../../openspec/changes/mapa-simulado-presentacion/proposal.md). La preparación del guion completo se sigue en [#111](https://github.com/agustinvallante/ZafraFlow/issues/111).
 
 ## Iniciar
 
@@ -67,4 +67,4 @@ Las coordenadas, viajes y llegadas no se envían a la API; sólo se leen el cat�
 | Red vial, recorridos y etiquetas | `geometriaMapa.test.ts` en componentes/mapa |
 | API desconectada y recarga real | Guion de navegador descrito arriba y evidencia publicada en la PR |
 
-Las pruebas de distancia son deterministas. El tiempo aproximado del guion depende del instante de carga y del refresco del navegador. La CI y el comentario de revisión de [#105](https://github.com/agustinvallante/AgroFlow/pull/105) registran la evidencia de cada commit.
+Las pruebas de distancia son deterministas. El tiempo aproximado del guion depende del instante de carga y del refresco del navegador. La CI y el comentario de revisión de [#105](https://github.com/agustinvallante/ZafraFlow/pull/105) registran la evidencia de cada commit.

@@ -1,10 +1,10 @@
 # Mapa simulado para la presentación
 
-El equipo autorizó el 2026-11-14 el uso de viajes ficticios para la exposición. Este cambio documenta el alcance de [PR #105](https://github.com/agustinvallante/AgroFlow/pull/105) y prepara su revisión. Se relaciona con [QA de presentación #111](https://github.com/agustinvallante/AgroFlow/issues/111) y el límite entre demo y MVP de [#75](https://github.com/agustinvallante/AgroFlow/issues/75).
+El equipo autorizó el 2026-11-14 el uso de viajes ficticios para la exposición. Este cambio documenta el alcance de [PR #105](https://github.com/agustinvallante/ZafraFlow/pull/105) y prepara su revisión. Se relaciona con [QA de presentación #111](https://github.com/agustinvallante/ZafraFlow/issues/111) y el límite entre demo y MVP de [#75](https://github.com/agustinvallante/ZafraFlow/issues/75).
 
 ## Resultado
 
-La pestaña Mapa toma de AgroFlow API las fincas del catálogo y los turnos activos de la cola, agrega un viaje por turno sin intervención del operador, conserva campos de prueba para la demo y permite observar un recorrido estimado de finca a ingenio sobre una red vial simulada. Al tocar un camión muestra su detalle. Identifica como simulado lo que la API todavía no publica y lo conserva en el navegador para continuar el ensayo después de recargar.
+La pestaña Mapa toma de ZafraFlow API las fincas del catálogo y los turnos activos de la cola, agrega un viaje por turno sin intervención del operador, conserva campos de prueba para la demo y permite observar un recorrido estimado de finca a ingenio sobre una red vial simulada. Al tocar un camión muestra su detalle. Identifica como simulado lo que la API todavía no publica y lo conserva en el navegador para continuar el ensayo después de recargar.
 
 La capacidad nueva [mapa-simulado](specs/mapa-simulado/spec.md) contiene los requisitos verificables. La [guía de demostración](../../../docs/development/mapa-simulado-presentacion.md) aporta datos de prueba, pasos y correspondencia con las pruebas existentes.
 
@@ -20,7 +20,7 @@ La capacidad nueva [mapa-simulado](specs/mapa-simulado/spec.md) contiene los req
 - Representación SVG con un fondo de rutas, accesos y ríos simulados; cada recorrido sigue esos caminos.
 - Camiones como círculos, fincas e ingenio como cuadrados, y un recuadro de detalle del camión: patente, estado, transportista del turno, finca, horarios, distancia total y restante.
 
-La autorización corresponde a una demostración independiente. Las lecturas operativas del dashboard siguen obteniéndose de AgroFlow API, según [ADR-003](../../../docs/architecture/decisions/ADR-003-backend-fuente-de-verdad.md) y [ADR-005](../../../docs/architecture/decisions/ADR-005-continuidad-react-vite-para-el-mvp.md).
+La autorización corresponde a una demostración independiente. Las lecturas operativas del dashboard siguen obteniéndose de ZafraFlow API, según [ADR-003](../../../docs/architecture/decisions/ADR-003-backend-fuente-de-verdad.md) y [ADR-005](../../../docs/architecture/decisions/ADR-005-continuidad-react-vite-para-el-mvp.md).
 
 ## Límites y decisiones posteriores
 

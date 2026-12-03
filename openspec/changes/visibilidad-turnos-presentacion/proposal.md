@@ -2,8 +2,8 @@
 
 ## Why
 
-Las issues [#108](https://github.com/agustinvallante/AgroFlow/issues/108) y
-[#109](https://github.com/agustinvallante/AgroFlow/issues/109) corrigen dos
+Las issues [#108](https://github.com/agustinvallante/ZafraFlow/issues/108) y
+[#109](https://github.com/agustinvallante/ZafraFlow/issues/109) corrigen dos
 recorridos que ya persisten correctamente en LocalDemo. Un alta con ventana de
 otro día queda oculta en la cola de hoy, y el panel omite camiones en curso cuya
 ventana no pertenece al día actual.

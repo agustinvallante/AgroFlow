@@ -43,4 +43,4 @@
 - [ ] Aprobar o rechazar normalización de WhatsApp en OD-013 antes de consolidarla en la spec canónica.
 - [ ] Resolver dependencias funcionales de B38 y evidencia de aceptación G01–G12; no se declaran completas.
 
-Los resultados y enlaces de la CI del head publicado se mantienen en [PR #47](https://github.com/agustinvallante/AgroFlow/pull/47). No archivar este cambio como capacidad de producto completada mientras las dependencias funcionales anteriores sigan abiertas.
+Los resultados y enlaces de la CI del head publicado se mantienen en [PR #47](https://github.com/agustinvallante/ZafraFlow/pull/47). No archivar este cambio como capacidad de producto completada mientras las dependencias funcionales anteriores sigan abiertas.

@@ -6,7 +6,7 @@
 
 ## Contexto
 
-Las PR [#66](https://github.com/agustinvallante/AgroFlow/pull/66) y [#65](https://github.com/agustinvallante/AgroFlow/pull/65) incorporaron a `main` un dashboard React, TypeScript y Vite. La cola de turnos ya tiene un adaptador HTTP para el contrato de la demo, pruebas y un modo mock explícito para las vistas todavía no conectadas. La [PR #47](https://github.com/agustinvallante/AgroFlow/pull/47), aún no integrada, propone otra base con Next.js. Mantener ambas como supuestas arquitecturas vigentes haría ambiguos el backlog, las revisiones y la documentación.
+Las PR [#66](https://github.com/agustinvallante/ZafraFlow/pull/66) y [#65](https://github.com/agustinvallante/ZafraFlow/pull/65) incorporaron a `main` un dashboard React, TypeScript y Vite. La cola de turnos ya tiene un adaptador HTTP para el contrato de la demo, pruebas y un modo mock explícito para las vistas todavía no conectadas. La [PR #47](https://github.com/agustinvallante/ZafraFlow/pull/47), aún no integrada, propone otra base con Next.js. Mantener ambas como supuestas arquitecturas vigentes haría ambiguos el backlog, las revisiones y la documentación.
 
 La decisión no cambia por sí sola requisitos de negocio. Las capacidades obligatorias siguen definidas en OpenSpec y la API conserva la autoridad operativa descrita en [ADR-003](ADR-003-backend-fuente-de-verdad.md).
 

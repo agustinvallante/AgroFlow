@@ -19,7 +19,7 @@
 - [x] 3.4 Abrir una PR conjunta a main y registrar la evidencia sin mergear.
 
 PR de implementación y evidencia:
-[#115](https://github.com/agustinvallante/AgroFlow/pull/115).
+[#115](https://github.com/agustinvallante/ZafraFlow/pull/115).
 
 ## 4. Correcciones de la review de Braian
 

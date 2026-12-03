@@ -2,7 +2,7 @@
 
 ## Why
 
-La copia inicial de ICS2026-backend todavía publicaba controladores de productos, pedidos y registro de clientes. No pertenecen a ZafraFlow y crean rutas, dependencias y migraciones que interfieren con el trabajo paralelo del MVP. La issue [B01](https://github.com/agustinvallante/AgroFlow/issues/8) solicita retirarlos sin perder el recorrido persistente de turnos de la demo.
+La copia inicial de ICS2026-backend todavía publicaba controladores de productos, pedidos y registro de clientes. No pertenecen a ZafraFlow y crean rutas, dependencias y migraciones que interfieren con el trabajo paralelo del MVP. La issue [B01](https://github.com/agustinvallante/ZafraFlow/issues/8) solicita retirarlos sin perder el recorrido persistente de turnos de la demo.
 
 ## What Changes
 

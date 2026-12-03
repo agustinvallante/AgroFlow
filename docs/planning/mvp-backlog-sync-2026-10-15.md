@@ -7,17 +7,17 @@ Es un inventario de implementación: no sustituye OpenSpec ni aprueba propuestas
 
 ## Base integrada y aportes pendientes
 
-Base comprobada: [`main` en `92a80c1`](https://github.com/agustinvallante/AgroFlow/tree/92a80c1b81d3f456d1ca46224f7e73602bfc99db).
+Base comprobada: [`main` en `92a80c1`](https://github.com/agustinvallante/ZafraFlow/tree/92a80c1b81d3f456d1ca46224f7e73602bfc99db).
 Los estados siguientes son una fotografía, no un monitor automático.
 
 | Aporte | Estado en este corte | Consecuencia para las issues |
 |---|---|---|
 | #76/#77; B01 #8 | Integrados; B01 cerrada | Usar `AgroFlow.sln` y `AgroFlow.*`. No repetir renombre/retiro de e-commerce ni recuperar Customer/registro público. Preservar detector y continuidad de SQLite anterior. |
 | API y frontend de demo | Integrados | Reutilizar appointments/transitions, migraciones/seed y cola HTTP React/Vite. Faltan perfil seguro/segregado, contratos y capacidades del MVP. |
-| [PR #47](https://github.com/agustinvallante/AgroFlow/pull/47), `efe8c7c` | Draft, no integrada | Coordinar adopción de entidades, servicio/repositorio de maestros, contexto de identidad y pruebas. `MasterDataController` tiene `[NonController]`: no publica CRUD. Su descripción conserva referencias antiguas; las guías actuales ya marcan Next.js como propuesta supersedida. |
-| [PR #79](https://github.com/agustinvallante/AgroFlow/pull/79), `15944f4` | Abierta, no integrada | Ruta objetivo del bot: `chatbot/workflows/Chatbot.json`; Compose/ejemplo en `infra/`. No hacer otra importación ni mantener dos copias operativas. Empaquetado/saludo/conectividad no acreditan E2E de turnos. |
-| [PR #80](https://github.com/agustinvallante/AgroFlow/pull/80), `4a89295` | Abierta, nueva review solicitada | Controles de CI y 39 pruebas estáticas de integración pendientes de incorporación. No duplicarlos en B04/B06/B07 ni afirmar que ya rigen main. No sustituyen seguridad runtime ni G01–G12. |
-| [PR #88](https://github.com/agustinvallante/AgroFlow/pull/88) | Documento integrado | [Historial WhatsApp](propuesta-persistencia-conversaciones-whatsapp.md) sigue siendo propuesta no aprobada/no implementada. No agrega tablas/endpoints ni se vuelve criterio obligatorio del MVP por este refresco. |
+| [PR #47](https://github.com/agustinvallante/ZafraFlow/pull/47), `efe8c7c` | Draft, no integrada | Coordinar adopción de entidades, servicio/repositorio de maestros, contexto de identidad y pruebas. `MasterDataController` tiene `[NonController]`: no publica CRUD. Su descripción conserva referencias antiguas; las guías actuales ya marcan Next.js como propuesta supersedida. |
+| [PR #79](https://github.com/agustinvallante/ZafraFlow/pull/79), `15944f4` | Abierta, no integrada | Ruta objetivo del bot: `chatbot/workflows/Chatbot.json`; Compose/ejemplo en `infra/`. No hacer otra importación ni mantener dos copias operativas. Empaquetado/saludo/conectividad no acreditan E2E de turnos. |
+| [PR #80](https://github.com/agustinvallante/ZafraFlow/pull/80), `4a89295` | Abierta, nueva review solicitada | Controles de CI y 39 pruebas estáticas de integración pendientes de incorporación. No duplicarlos en B04/B06/B07 ni afirmar que ya rigen main. No sustituyen seguridad runtime ni G01–G12. |
+| [PR #88](https://github.com/agustinvallante/ZafraFlow/pull/88) | Documento integrado | [Historial WhatsApp](propuesta-persistencia-conversaciones-whatsapp.md) sigue siendo propuesta no aprobada/no implementada. No agrega tablas/endpoints ni se vuelve criterio obligatorio del MVP por este refresco. |
 
 ## Decisiones que se conservan
 
@@ -31,8 +31,8 @@ Los estados siguientes son una fotografía, no un monitor automático.
 
 | Issues | Qué aprovechar | Qué falta para cerrar |
 |---|---|---|
-| B00 [#7](https://github.com/agustinvallante/AgroFlow/issues/7) | Contrato de demo y ADR ya integrados; propuestas de #47/#88 | Contrato/ejemplos y decisiones del primer corte seguro; luego los siguientes slices. No exigir resolver todo el MVP antes de cualquier avance. |
-| B02/B03 [#9](https://github.com/agustinvallante/AgroFlow/issues/9)/[#10](https://github.com/agustinvallante/AgroFlow/issues/10) | Modelo/contexto/seed existentes, Identity y fundación condicional #47 | Migraciones incrementales, dos ingenios y perfil seguro coherente. Probar base limpia y actualización respaldada sin descartar IDs/turnos/historial. |
+| B00 [#7](https://github.com/agustinvallante/ZafraFlow/issues/7) | Contrato de demo y ADR ya integrados; propuestas de #47/#88 | Contrato/ejemplos y decisiones del primer corte seguro; luego los siguientes slices. No exigir resolver todo el MVP antes de cualquier avance. |
+| B02/B03 [#9](https://github.com/agustinvallante/ZafraFlow/issues/9)/[#10](https://github.com/agustinvallante/ZafraFlow/issues/10) | Modelo/contexto/seed existentes, Identity y fundación condicional #47 | Migraciones incrementales, dos ingenios y perfil seguro coherente. Probar base limpia y actualización respaldada sin descartar IDs/turnos/historial. |
 | B04/B05/B10 #11/#12/#14 | Suite/hosting/errores de appointments, transacciones y login existentes | Errores uniformes, aislamiento HTTP real, política de idempotencia/auditoría y contrato de acceso MVP. No crear otra solución/test project ni rehacer arreglos de #77. |
 | B11–B24/B38 #15–#28/#43 | Entidades/seed y servicios/repositorio de #47 si se corrigen/adoptan | Contrato público, migraciones, endpoints, permisos y pruebas de maestros/asociaciones. No cerrar por presencia de `[NonController]` ni reimplementar sin coordinar la reutilización. |
 | B25–B29 #29–#33 | Appointments, detalle, estados/cancelación y cupos demo | Seguridad, prioridad/calendario, idempotencia, proyección paginada y pruebas MVP sobre el servicio existente, sin API paralela. |
@@ -75,7 +75,7 @@ Ready.** Aplicar la [puerta de refinamiento](../development/issue-readiness.md):
 operaciones/schemas/errores y decisiones del slice aprobados antes de delegar
 su implementación. Los placeholders y nombres previstos no son contrato.
 
-La [épica #46](https://github.com/agustinvallante/AgroFlow/issues/46) permanece
+La [épica #46](https://github.com/agustinvallante/ZafraFlow/issues/46) permanece
 abierta. CI verde, una PR parcial o un documento no prueban la
 [aceptación del MVP](../product/mvp-acceptance.md). Historial conversacional,
 reportes/mapa, configuración editable, infraestructura productiva o cambio de

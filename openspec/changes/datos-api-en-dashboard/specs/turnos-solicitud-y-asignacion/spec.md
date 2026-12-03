@@ -4,7 +4,7 @@
 
 ### Requirement: Datos maestros en el alta manual del dashboard
 
-El alta manual del dashboard SHALL ofrecer para elegir los transportistas que la API informa como activos y habilitados para solicitar turnos, las patentes de los camiones asociados al transportista elegido y las fincas activas del catálogo. Las opciones SHALL leerse de AgroFlow API al abrir el formulario. La carga estimada SHALL ser obligatoria y mayor que cero antes de enviar el alta. El dashboard MUST NOT inferir habilitaciones ni asociaciones por su cuenta, y la API SHALL seguir validando el alta.
+El alta manual del dashboard SHALL ofrecer para elegir los transportistas que la API informa como activos y habilitados para solicitar turnos, las patentes de los camiones asociados al transportista elegido y las fincas activas del catálogo. Las opciones SHALL leerse de ZafraFlow API al abrir el formulario. La carga estimada SHALL ser obligatoria y mayor que cero antes de enviar el alta. El dashboard MUST NOT inferir habilitaciones ni asociaciones por su cuenta, y la API SHALL seguir validando el alta.
 
 #### Scenario: Transportista con un camión
 

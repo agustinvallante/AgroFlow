@@ -1,6 +1,6 @@
 # Validar la patente de los turnos de LocalDemo
 
-> **Estado: corrección acotada a `LocalDemo`.** Resuelve [#112](https://github.com/agustinvallante/AgroFlow/issues/112), hallazgo A05 de la auditoría de presentación del 2026-11-14. Base: `main` en `8873a26`.
+> **Estado: corrección acotada a `LocalDemo`.** Resuelve [#112](https://github.com/agustinvallante/ZafraFlow/issues/112), hallazgo A05 de la auditoría de presentación del 2026-11-14. Base: `main` en `8873a26`.
 
 ## Problema
 
@@ -18,7 +18,7 @@ El cambio [`demo-local-turnos-basicos`](../demo-local-turnos-basicos/specs/turno
 
 ## Fuera de alcance
 
-- Las lecturas internas del MVP con JWT ([#106](https://github.com/agustinvallante/AgroFlow/pull/106)), que validan la patente en su propio controlador.
+- Las lecturas internas del MVP con JWT ([#106](https://github.com/agustinvallante/ZafraFlow/pull/106)), que validan la patente en su propio controlador.
 - La política temporal de corte de `OD-005`.
 - El formato oficial de patentes argentinas. La regla sólo evita una normalización vacía.
 

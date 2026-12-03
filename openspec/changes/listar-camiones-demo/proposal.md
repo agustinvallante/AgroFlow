@@ -1,10 +1,10 @@
 # Listar camiones en LocalDemo
 
-> **Estado: primera entrega incremental de [B15 #19](https://github.com/agustinvallante/AgroFlow/issues/19), acotada a `LocalDemo`.** Base: `main` en `8873a26`.
+> **Estado: primera entrega incremental de [B15 #19](https://github.com/agustinvallante/ZafraFlow/issues/19), acotada a `LocalDemo`.** Base: `main` en `8873a26`.
 
 ## Objetivo
 
-Que el dashboard pueda consultar los camiones del ingenio (patente, tipo de flota y si está habilitado) con el backend como fuente de verdad. Es el paso previo para gestionar camiones (F03 [#69](https://github.com/agustinvallante/AgroFlow/issues/69)) y para consultar asociaciones (B38 [#43](https://github.com/agustinvallante/AgroFlow/issues/43)).
+Que el dashboard pueda consultar los camiones del ingenio (patente, tipo de flota y si está habilitado) con el backend como fuente de verdad. Es el paso previo para gestionar camiones (F03 [#69](https://github.com/agustinvallante/ZafraFlow/issues/69)) y para consultar asociaciones (B38 [#43](https://github.com/agustinvallante/ZafraFlow/issues/43)).
 
 ## Decisiones aplicadas
 
@@ -23,7 +23,7 @@ Que el dashboard pueda consultar los camiones del ingenio (patente, tipo de flot
 
 - Alta, edición, inhabilitación y detalle de camiones (B16–B18): campos editables pendientes en `OD-013`.
 - Asociaciones transportista–camión (B23, B24, B38): gestión pendiente en `OD-007` y `OD-013`.
-- Identidad JWT por ingenio, permisos por rol y paginación del MVP: dependen de B03 y del contrato de lecturas de [#106](https://github.com/agustinvallante/AgroFlow/pull/106).
+- Identidad JWT por ingenio, permisos por rol y paginación del MVP: dependen de B03 y del contrato de lecturas de [#106](https://github.com/agustinvallante/ZafraFlow/pull/106).
 - Consumo desde el frontend: el proxy del dashboard sólo reenvía las rutas que ya consume, y la pantalla corresponde a F03 #69.
 
 ## Cobertura de B15

@@ -1,6 +1,6 @@
 # Recuperación de Chatbot y Transportistas — #113
 
-La corrección de [#113](https://github.com/agustinvallante/AgroFlow/issues/113)
+La corrección de [#113](https://github.com/agustinvallante/ZafraFlow/issues/113)
 parte de main `eeb5f3b` y se especifica en
 [recuperar-cargas-dashboard](../../openspec/changes/recuperar-cargas-dashboard/proposal.md).
 Reutiliza los GET de conversaciones, mensajes y transportistas publicados en

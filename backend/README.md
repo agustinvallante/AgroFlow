@@ -58,8 +58,8 @@ Su respuesta exitosa actual es JSON con `token` y `userInfo` (`email`,
 el texto `Credenciales inválidas.`, no `problem+json`.
 
 La especificación de ese login corresponde a
-[B10 #14](https://github.com/agustinvallante/AgroFlow/issues/14), coordinado con
-[B03 #10](https://github.com/agustinvallante/AgroFlow/issues/10).
+[B10 #14](https://github.com/agustinvallante/ZafraFlow/issues/14), coordinado con
+[B03 #10](https://github.com/agustinvallante/ZafraFlow/issues/10).
 El [alcance y los pendientes de seguridad](../openspec/changes/definir-lecturas-turnos-mvp/proposal.md#login-provisional-y-trabajo-restante-de-b03)
 incluyen bloqueo/limitación de intentos y diferencias de tiempo para usuarios
 inexistentes. No se consideran resueltos en este corte.

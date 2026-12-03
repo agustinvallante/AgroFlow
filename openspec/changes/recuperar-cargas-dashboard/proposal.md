@@ -2,7 +2,7 @@
 
 ## Why
 
-La [issue #113](https://github.com/agustinvallante/AgroFlow/issues/113), hallazgo
+La [issue #113](https://github.com/agustinvallante/ZafraFlow/issues/113), hallazgo
 A06 de la auditoría, identifica que una falla inicial deja Chatbot bloqueado
 aunque el polling vuelva a recibir conversaciones. Transportistas tampoco
 ofrece un reintento desde su error inicial.
