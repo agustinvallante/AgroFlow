@@ -162,7 +162,7 @@ con `AGROFLOW_DASHBOARD_KEY`, sin prefijo `VITE_`.
    `canRequestAppointments: true` y la patente en `activeTruckPlates`.
 
 Si no aparece el rango de invitados, verificá que estés ejecutando una
-versión que incluya [#130](https://github.com/agustinvallante/AgroFlow/pull/130),
+versión que incluya [#130](https://github.com/agustinvallante/ZafraFlow/pull/130),
 reiniciá la API con la misma SQLite y pulsá **Actualizar**. El seed incorpora
 estos camiones al arrancar. Para volver a usar una patente que ya se ensayó,
 seguí los [pasos para cerrar el turno y desasociar el camión](local-demo-runbook.md#reutilizar-el-camión-de-un-invitado).

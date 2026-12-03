@@ -31,7 +31,7 @@ El CI `38101125508` corresponde al SHA previo `efe8c7c`, no a la integración ac
 
 El commit `32d63ac5562ff86f8b098ae7270c1d4f1253a180` incorpora main `a6b38e2400fab10be9fd7fefb1e1d07496ee3ca6` y resuelve el conflicto del proyecto de pruebas conservando TestHost/MVC Testing 8.0.31 y SQLite 9.0.7. Conserva también `source-map-js` 1.2.2 del parche de seguridad ya integrado en main. No cambia reglas, esquema ni habilita datos maestros.
 
-Sobre esa integración se repitieron restore/build y las suites: backend 209/209, frontend 37/37, typecheck/lint/build y auditoría npm sin vulnerabilidades. La evidencia de CI del candidato final y la decisión de revisión se registran por SHA en [PR #47](https://github.com/agustinvallante/AgroFlow/pull/47); la CI antigua no las sustituye. Las dependencias funcionales y la aceptación del MVP siguen pendientes.
+Sobre esa integración se repitieron restore/build y las suites: backend 209/209, frontend 37/37, typecheck/lint/build y auditoría npm sin vulnerabilidades. La evidencia de CI del candidato final y la decisión de revisión se registran por SHA en [PR #47](https://github.com/agustinvallante/ZafraFlow/pull/47); la CI antigua no las sustituye. Las dependencias funcionales y la aceptación del MVP siguen pendientes.
 
 ## Fuera de alcance
 

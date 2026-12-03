@@ -1,8 +1,8 @@
 # Rendimiento de consultas de turnos — pendiente del MVP
 
-Estado: pendiente de implementación en [F06 #72](https://github.com/agustinvallante/AgroFlow/issues/72)
-y de coordinación con el panel [F07 #73](https://github.com/agustinvallante/AgroFlow/issues/73).
-Observación registrada en la [review de la PR #115](https://github.com/agustinvallante/AgroFlow/pull/115#discussion_r4579234626).
+Estado: pendiente de implementación en [F06 #72](https://github.com/agustinvallante/ZafraFlow/issues/72)
+y de coordinación con el panel [F07 #73](https://github.com/agustinvallante/ZafraFlow/issues/73).
+Observación registrada en la [review de la PR #115](https://github.com/agustinvallante/ZafraFlow/pull/115#discussion_r4579234626).
 Esta nota registra deuda técnica; no agrega endpoints ni cambia el contrato de la presentación.
 
 ## Comportamiento actual de LocalDemo
@@ -36,14 +36,14 @@ el detalle y actualiza el estado con el resumen vigente.
 
 ## Trabajo a realizar al integrar el MVP
 
-1. Coordinar F06/F07 con [la PR #106](https://github.com/agustinvallante/AgroFlow/pull/106),
+1. Coordinar F06/F07 con [la PR #106](https://github.com/agustinvallante/ZafraFlow/pull/106),
    que propone listado paginado con proyección completa de cada turno.
    Adaptar DTO, mapper, repositorio y caso de uso al contrato finalmente aceptado,
    usando sus campos para la fila sin un GET de detalle por cada ítem.
 2. Mantener el detalle individual para la selección explícita y su actualización,
    preservando autorización por ingenio y descarte de lecturas anteriores a una
    transición confirmada.
-3. Acordar en [B00 #7](https://github.com/agustinvallante/AgroFlow/issues/7) la consulta
+3. Acordar en [B00 #7](https://github.com/agustinvallante/ZafraFlow/issues/7) la consulta
    del panel para activos de cualquier fecha. El contrato MVP de #106 no admite
    `active=true` y su listado sin fecha mantiene el día actual. Tampoco devuelve
    el arreglo de resúmenes de LocalDemo: devuelve una página con `items`.

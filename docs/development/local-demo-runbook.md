@@ -187,7 +187,7 @@ La corrección conserva el historial existente y no requiere reinicializar la ba
 
 ## Ensayo con WhatsApp real
 
-Guion de la [#110](https://github.com/agustinvallante/AgroFlow/issues/110).
+Guion de la [#110](https://github.com/agustinvallante/ZafraFlow/issues/110).
 El circuito a comprobar es teléfono → WhatsApp → Evolution → n8n → API →
 SQLite y dashboard, con la respuesta visible en el teléfono.
 

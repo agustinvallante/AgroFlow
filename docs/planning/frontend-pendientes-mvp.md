@@ -1,16 +1,33 @@
 # Estado y pendientes del frontend
 
-> **Estado: inventario de trabajo, no normativo.** No aprueba rutas, DTO ni decisiones; lo que falta requiere su cambio OpenSpec y contrato. **Corte:** 2026-11-07.
+> **Inventario de trabajo.** OpenSpec y los contratos aprobados definen el comportamiento. **Corte vigente: 2026-12-03.**
 
-**Actualización del 2026-11-14.** La [PR #105](https://github.com/agustinvallante/AgroFlow/pull/105) incorpora el [mapa simulado para la presentación](../development/mapa-simulado-presentacion.md), pendiente de revisión e integración. Su [cambio OpenSpec](../../openspec/changes/mapa-simulado-presentacion/proposal.md) autoriza datos manuales para el viaje finca → ingenio y conserva la independencia de los turnos de la API. Las filas históricas siguientes describen el corte anterior.
+## Estado vigente
+
+La presentación se realizó con LocalDemo. El perfil MVP ya tiene lecturas de turnos autenticadas por ingenio en backend ([#106](https://github.com/agustinvallante/ZafraFlow/pull/106)). El frontend debe incorporar la sesión y consumir ese contrato.
+
+| Issue | Base integrada y trabajo restante |
+|---|---|
+| **#67 · Sesión** | El login provisional de backend emite JWT para las lecturas. Falta la sesión web con aislamiento de cachés y las decisiones de contrato de #14. |
+| **#68 · Transportistas** | LocalDemo permite listar, crear, editar, inhabilitar y reactivar ([#127](https://github.com/agustinvallante/ZafraFlow/pull/127), [#131](https://github.com/agustinvallante/ZafraFlow/pull/131)). Falta integrar el perfil MVP por rol e ingenio. |
+| **#69–#70 · Camiones y fincas** | Hay catálogos de lectura de LocalDemo, usados para selección de camiones, alta de turnos y mapa. Faltan las vistas y operaciones administrativas. |
+| **#71 · Asociaciones** | El dashboard permite asociar y desasociar en LocalDemo ([#124](https://github.com/agustinvallante/ZafraFlow/pull/124)). Falta el contrato autenticado y la prueba con dos ingenios. |
+| **#72 · Turnos** | La cola de demo está integrada. Falta conectar sesión, proyección y paginación de #106, y las mutaciones MVP de #31–#33. |
+| **#73 · Panel** | Franjas y cupos de LocalDemo publicados e integrados ([#119](https://github.com/agustinvallante/ZafraFlow/pull/119), [#120](https://github.com/agustinvallante/ZafraFlow/pull/120)). #39/#44 siguen pendientes para indicadores y ventanas del perfil autenticado. |
+| **#74 · Interrupciones** | Los incidentes de un camión en ruta se visualizan en LocalDemo ([#132](https://github.com/agustinvallante/ZafraFlow/pull/132), [#137](https://github.com/agustinvallante/ZafraFlow/pull/137)). Faltan las interrupciones del ingenio y sus efectos operativos. |
+| **#75 · Aceptación** | Ya hay guion y respaldo local con datos ficticios. Falta la evidencia integrada del perfil MVP. El mapa sigue siendo simulado y el chat ya consulta el historial de la API. |
+
+**En revisión:** la [PR #138](https://github.com/agustinvallante/ZafraFlow/pull/138) propone el reporte diario y la configuración de recepción de solo lectura para LocalDemo. Su aprobación y su recorrido de prueba quedan registrados en esa PR.
+
+## Inventario histórico del 2026-11-07
 
 ## Base analizada
 
 | Fuente | Referencia | Estado |
 |---|---|---|
 | `main` | `48f7533` | Integra el #97 y el #100: contrato `0.5.0`, sin mocks y con auditoría `npm audit` en verde |
-| [PR #97](https://github.com/agustinvallante/AgroFlow/pull/97) | `d13528f` | Integrado en `main`. Contrato `0.5.0`: conversaciones, transportistas y lectura de fincas, con resoluciones parciales `LocalDemo` en [open-decisions.md](open-decisions.md) |
-| [PR #100](https://github.com/agustinvallante/AgroFlow/pull/100) | `48f7533` | Integrado en `main`. Retira el modo mock: el dashboard muestra únicamente datos de la API |
+| [PR #97](https://github.com/agustinvallante/ZafraFlow/pull/97) | `d13528f` | Integrado en `main`. Contrato `0.5.0`: conversaciones, transportistas y lectura de fincas, con resoluciones parciales `LocalDemo` en [open-decisions.md](open-decisions.md) |
+| [PR #100](https://github.com/agustinvallante/ZafraFlow/pull/100) | `48f7533` | Integrado en `main`. Retira el modo mock: el dashboard muestra únicamente datos de la API |
 
 Los requisitos salen de [OpenSpec](../../openspec/specs/) y de la [aceptación del MVP](../product/mvp-acceptance.md). Las issues F01–F09 (`#67`–`#75`) se contrastaron con sus títulos vigentes en GitHub y con el [corte de backlog](mvp-backlog-sync-2026-10-15.md).
 

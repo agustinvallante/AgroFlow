@@ -2,7 +2,7 @@
 
 ### Requirement: Simulación identificable e independiente
 
-La pestaña Mapa SHALL tomar de AgroFlow API el catálogo de fincas y los turnos activos de la cola, e identificar que las ubicaciones y los recorridos son estimados en el navegador, sin GPS. Lo que la API todavía no publica (coordenadas de ingenio y fincas, hora de salida, posición y hora de llegada) SHALL resolverse en el frontend como medida temporal. Los viajes simulados MUST NOT crear ni modificar turnos, estados operativos, capacidad o conversaciones del sistema.
+La pestaña Mapa SHALL tomar de ZafraFlow API el catálogo de fincas y los turnos activos de la cola, e identificar que las ubicaciones y los recorridos son estimados en el navegador, sin GPS. Lo que la API todavía no publica (coordenadas de ingenio y fincas, hora de salida, posición y hora de llegada) SHALL resolverse en el frontend como medida temporal. Los viajes simulados MUST NOT crear ni modificar turnos, estados operativos, capacidad o conversaciones del sistema.
 
 #### Scenario: Fincas no disponibles
 

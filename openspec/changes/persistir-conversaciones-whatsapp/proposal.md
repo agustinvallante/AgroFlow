@@ -66,4 +66,4 @@
 
 ## Trazabilidad
 
-Epic [#46](https://github.com/agustinvallante/AgroFlow/issues/46), con [#7](https://github.com/agustinvallante/AgroFlow/issues/7) (B00) y [#42](https://github.com/agustinvallante/AgroFlow/issues/42) como referencias. Se apoya en las resoluciones parciales de OD-006, OD-008, OD-009, OD-010, OD-011 y OD-013 del [registro de decisiones](../../../docs/planning/open-decisions.md).
+Epic [#46](https://github.com/agustinvallante/ZafraFlow/issues/46), con [#7](https://github.com/agustinvallante/ZafraFlow/issues/7) (B00) y [#42](https://github.com/agustinvallante/ZafraFlow/issues/42) como referencias. Se apoya en las resoluciones parciales de OD-006, OD-008, OD-009, OD-010, OD-011 y OD-013 del [registro de decisiones](../../../docs/planning/open-decisions.md).

@@ -1,10 +1,10 @@
 # Listar ventanas y cupos en LocalDemo
 
-> **Estado: primera entrega incremental de [B39 #44](https://github.com/agustinvallante/AgroFlow/issues/44), acotada a `LocalDemo`.** Base: `main` en `75d8b27`. Autorizada por Agustín en la [confirmación de la issue #44](https://github.com/agustinvallante/AgroFlow/issues/44#issuecomment-6905858031), que prevalece sobre la propuesta previa.
+> **Estado: primera entrega incremental de [B39 #44](https://github.com/agustinvallante/ZafraFlow/issues/44), acotada a `LocalDemo`.** Base: `main` en `75d8b27`. Autorizada por Agustín en la [confirmación de la issue #44](https://github.com/agustinvallante/ZafraFlow/issues/44#issuecomment-6905858031), que prevalece sobre la propuesta previa.
 
 ## Objetivo
 
-Que el dashboard pueda consultar las ventanas de recepción del ingenio para una fecha, incluidas las franjas vacías, con su capacidad, su ocupación y los cupos restantes calculados por el backend. Alimenta la cola visual de F07 [#73](https://github.com/agustinvallante/AgroFlow/issues/73) sin que el frontend calcule disponibilidad.
+Que el dashboard pueda consultar las ventanas de recepción del ingenio para una fecha, incluidas las franjas vacías, con su capacidad, su ocupación y los cupos restantes calculados por el backend. Alimenta la cola visual de F07 [#73](https://github.com/agustinvallante/ZafraFlow/issues/73) sin que el frontend calcule disponibilidad.
 
 ## Decisiones aplicadas
 
@@ -13,7 +13,7 @@ Las cuatro decisiones fueron propuestas y confirmadas en la issue; ninguna cierr
 1. **Ruta:** `GET /api/v1/windows`, coherente con `/api/v1/trucks`, `/api/v1/drivers` y `/api/v1/farms`.
 2. **Fecha:** `date=YYYY-MM-DD` opcional. Sin ella se usa el día local actual del ingenio, de la medianoche local incluida a la siguiente excluida, igual que el listado de turnos. Se consultan las ventanas persistidas de esa fecha; sin ventanas, `200` con `[]`.
 3. **Calendario:** se reutilizan las ventanas existentes y el seed de demo (hoy y mañana, 08:00–18:00, intervalos de 30 minutos, cupo 2). Son datos de arranque, no reglas del dominio. No hay generación dinámica, configuración editable ni horizonte nuevo.
-4. **Interrupciones:** la respuesta no informa indisponibilidad porque depende de B33 [#37](https://github.com/agustinvallante/AgroFlow/issues/37). Se documenta como limitación, sin simular el comportamiento.
+4. **Interrupciones:** la respuesta no informa indisponibilidad porque depende de B33 [#37](https://github.com/agustinvallante/ZafraFlow/issues/37). Se documenta como limitación, sin simular el comportamiento.
 
 ## Alcance
 

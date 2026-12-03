@@ -2,7 +2,7 @@
 
 ## Why
 
-El relevamiento y el prototipo dejaban abiertas reglas que impiden diseñar un contrato único y pruebas reproducibles: prioridad, elección de ventana, cardinalidad camión–transportista, configuración de capacidad, datos de solicitud, permisos internos y cola visual. Las alternativas confirmadas al planificar el backlog del backend ([B00](https://github.com/agustinvallante/AgroFlow/issues/7)) se registraron en [ADR-004](../../../docs/architecture/decisions/ADR-004-politicas-operativas-del-mvp.md).
+El relevamiento y el prototipo dejaban abiertas reglas que impiden diseñar un contrato único y pruebas reproducibles: prioridad, elección de ventana, cardinalidad camión–transportista, configuración de capacidad, datos de solicitud, permisos internos y cola visual. Las alternativas confirmadas al planificar el backlog del backend ([B00](https://github.com/agustinvallante/ZafraFlow/issues/7)) se registraron en [ADR-004](../../../docs/architecture/decisions/ADR-004-politicas-operativas-del-mvp.md).
 
 ## What Changes
 

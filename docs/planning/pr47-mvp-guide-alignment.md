@@ -18,7 +18,7 @@
 
 ### Identidad de las evidencias históricas previas a la sincronización
 
-- **Base publicada:** `efe8c7c8c00d8faad5c4c912c6adf5e57b3d1ea1`. El CI [38101125508](https://github.com/agustinvallante/AgroFlow/actions/runs/38101125508) corresponde a esa revisión anterior, no al diff local.
+- **Base publicada:** `efe8c7c8c00d8faad5c4c912c6adf5e57b3d1ea1`. El CI [38101125508](https://github.com/agustinvallante/ZafraFlow/actions/runs/38101125508) corresponde a esa revisión anterior, no al diff local.
 - **Candidato probado:** el HEAD `efe8c7c8c00d8faad5c4c912c6adf5e57b3d1ea1` más el diff local con orden de asociaciones por `Id` persistido y filtro de proyección por `truck.IngenioId`. Las mismas fuentes se consolidaron después en los commits `34f1c3ad624acdd244e96ca8e838aa3c920e98ff` y `25784be056b0c94d932325e146ff2092eae419de`; la suite no se repitió en esos SHAs.
 - **Ventana observada:** 2026-10-19 18:37:12–18:40:16 UTC. Runtime: Node 24.19.0, npm 11.17.0 y .NET 8.0.425.
 - **Resultados:** `dotnet restore backend/AgroFlow.sln` pasó; build Release sin warnings/errores; tests backend 209/209, sin fallas ni omitidos. Frontend `npm ci`, typecheck, lint, test (37/37 en cinco archivos) y build pasaron. OpenSpec estricto: 17/17; no hay cambios archivados. Redocly fue válido con un warning sobre health sin 4XX; enlaces locales: 107 archivos.
@@ -56,7 +56,7 @@ El DNI de solo dígitos sí es un acuerdo vigente de la spec canónica de datos 
 
 El mantenedor autorizó ajustar y verificar esta misma PR antes de aprobar/fusionar. El commit `32d63ac5562ff86f8b098ae7270c1d4f1253a180` incorpora main `a6b38e2400fab10be9fd7fefb1e1d07496ee3ca6`. El conflicto de `AgroFlow.Tests.csproj` se resolvió conservando TestHost/MVC Testing 8.0.31 y SQLite 9.0.7. Se mantienen los workflows y el parche de seguridad `source-map-js` 1.2.2 de main.
 
-Sobre esa integración se repitieron restore/build, backend 209/209 sin omitidos y frontend 37/37, typecheck/lint/build; `npm audit --audit-level=high` pasó con cero vulnerabilidades. Es evidencia nueva y distinta del snapshot anterior que todavía reportaba el advisory. Los cinco avisos de lint siguen visibles. La validación contractual/documental y la CI del head final se registran con su SHA en [PR #47](https://github.com/agustinvallante/AgroFlow/pull/47); una ejecución local no se presenta como CI remota.
+Sobre esa integración se repitieron restore/build, backend 209/209 sin omitidos y frontend 37/37, typecheck/lint/build; `npm audit --audit-level=high` pasó con cero vulnerabilidades. Es evidencia nueva y distinta del snapshot anterior que todavía reportaba el advisory. Los cinco avisos de lint siguen visibles. La validación contractual/documental y la CI del head final se registran con su SHA en [PR #47](https://github.com/agustinvallante/ZafraFlow/pull/47); una ejecución local no se presenta como CI remota.
 
 ## Revisión y tamaño
 

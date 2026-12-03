@@ -10,4 +10,4 @@
 - [x] 2.1 Documentar las medidas temporales en `frontend/README.md`.
 - [x] 2.2 Ejecutar tipos, lint, pruebas, build y validación OpenSpec estricta.
 
-PR de implementación: [#133](https://github.com/agustinvallante/AgroFlow/pull/133).
+PR de implementación: [#133](https://github.com/agustinvallante/ZafraFlow/pull/133).

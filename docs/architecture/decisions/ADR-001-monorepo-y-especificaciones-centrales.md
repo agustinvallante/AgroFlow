@@ -15,7 +15,7 @@ Separar inmediatamente el trabajo en repositorios independientes permitiría his
 ZafraFlow se mantiene como un monorepo con esta separación principal:
 
 ```text
-AgroFlow/
+ZafraFlow/
 ├── backend/
 ├── frontend/
 ├── openspec/
